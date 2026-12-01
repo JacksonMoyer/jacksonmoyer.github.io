@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jackson Moyer | Planetary Surface Processes</title>
+<meta name="description" content="Jackson Moyer, Stanford undergraduate researching planetary surface processes, sediment transport, and fault mechanics. Applying to planetary science PhD programs.">
+<style>
+:root{
+  --bg:#faf7f3; --surface:#ffffff; --ink:#1d1a18; --muted:#6b625b; --line:#e5ded6;
+  --accent:#b4482a; --accent-ink:#8f361d; --hero-a:#1b1412; --hero-b:#5a2a1c;
+  --serif: "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#14100e; --surface:#1d1816; --ink:#f1ebe5; --muted:#a79d94; --line:#34292a; --accent:#e0714f; --accent-ink:#f0a48c; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--accent-ink);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+nav .brand{white-space:nowrap;font-family:var(--serif);font-weight:600;color:var(--ink);text-decoration:none;letter-spacing:.01em}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:14.5px}
+nav ul a{color:var(--muted);text-decoration:none}
+nav ul a:hover{color:var(--accent)}
+nav .wrap{gap:16px}
+@media (max-width:640px){ nav ul li:nth-child(n+3){display:none} }
+
+/* hero */
+.hero{position:relative;color:#f6efe9;background:
+  linear-gradient(100deg,rgba(20,13,11,.90) 0%,rgba(30,18,14,.78) 50%,rgba(40,22,16,.48) 100%),
+  url("assets/hero.jpg") center 56%/cover no-repeat,
+  linear-gradient(160deg,var(--hero-a) 0%,#3a1c14 55%,var(--hero-b) 100%);
+  overflow:hidden}
+.hero::after{display:none}
+.hero .wrap{position:relative;z-index:1;padding-top:84px;padding-bottom:84px;display:grid;grid-template-columns:1fr 190px;gap:40px;align-items:center}
+.eyebrow{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#e9b39f;margin:0 0 14px}
+h1{font:600 clamp(38px,6vw,58px)/1.08 var(--serif);margin:0 0 18px;letter-spacing:-.01em}
+.hero p.lead{font-size:19px;max-width:34em;color:#f0e4dc;margin:0 0 26px}
+.hero .links{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:9px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.35);color:#fff;text-decoration:none;font-size:14.5px}
+.btn:hover{background:rgba(255,255,255,.12);color:#fff}
+.btn.primary{background:#e0714f;border-color:#e0714f;color:#1b0e09;font-weight:600}
+.btn.primary:hover{background:#eb8665;color:#1b0e09}
+.portrait{width:190px;height:190px;border-radius:50%;border:3px solid rgba(255,255,255,.25);background:#3a1c14;object-fit:cover;display:grid;place-items:center;font:600 56px var(--serif);color:#e9b39f;overflow:hidden}
+.portrait{position:relative}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
+@media (max-width:720px){ .hero .wrap{grid-template-columns:1fr;padding-top:56px;padding-bottom:64px} .portrait{order:-1;width:120px;height:120px;font-size:38px} }
+
+/* sections */
+section{padding:72px 0;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0}
+h2{font:600 30px/1.2 var(--serif);margin:0 0 8px;letter-spacing:-.005em}
+.kicker{color:var(--muted);margin:0 0 32px;max-width:40em}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media (max-width:760px){ .grid2{grid-template-columns:1fr} }
+
+.interest{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
+.interest h3{font:600 18px var(--serif);margin:0 0 6px}
+.interest p{margin:0;color:var(--muted);font-size:15.5px}
+
+/* research */
+.project{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px;margin-bottom:28px}
+.project .meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px;color:var(--muted);margin-bottom:10px}
+.project .meta strong{color:var(--accent-ink);font-weight:600;letter-spacing:.04em;text-transform:uppercase;font-size:12px}
+.project h3{font:600 23px/1.25 var(--serif);margin:0 0 12px}
+.project p{margin:0 0 12px}
+.project ul{margin:0 0 6px;padding-left:20px}
+.project li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tags span{font-size:12.5px;border:1px solid var(--line);border-radius:999px;padding:3px 11px;color:var(--muted)}
+.finding{border-left:3px solid var(--accent);padding:2px 0 2px 16px;margin:16px 0;color:var(--ink)}
+.finding b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:2px}
+.figures{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;margin-top:20px}
+figure{margin:0}
+figure img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);background:#fff;display:block}
+figcaption{font-size:13.5px;color:var(--muted);margin-top:8px;line-height:1.5}
+
+
+.project ul{margin:6px 0 0}
+.status{border-left:3px solid var(--line);padding:2px 0 2px 16px;margin:16px 0;color:var(--muted)}
+.status b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:2px}
+.note{font-size:15px;color:var(--muted);margin-top:30px}
+.figures figure.wide{grid-column:1/-1}
+figure b{color:var(--ink)}
+.figures a{display:block}
+
+.statement p{max-width:44em;font-size:18px;margin:0 0 1.1em}
+.statement{margin-top:20px}
+#research h2,#skills h2{margin-bottom:26px}
+
+/* simple lists */
+.rows{display:grid;gap:0}
+.row{display:grid;grid-template-columns:150px 1fr;gap:18px;padding:16px 0;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.row .when{color:var(--muted);font-size:14.5px}
+.row h3{font:600 17px var(--sans);margin:0 0 2px}
+.row p{margin:0;color:var(--muted);font-size:15.5px}
+@media (max-width:640px){ .row{grid-template-columns:1fr;gap:2px} }
+
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.skills h3{font:600 14px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 8px}
+.skills p{margin:0;color:var(--muted);font-size:15.5px}
+
+.contact{background:linear-gradient(160deg,var(--hero-a),#3a1c14);color:#f6efe9;border-radius:18px;padding:36px;display:grid;gap:10px}
+.contact h2{color:#fff}
+.contact a{color:#f0a48c}
+.contact p{margin:0;color:#e8d9cf}
+footer{padding:36px 0 56px;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Jackson Moyer</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#presentations">Presentations</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Planetary surface processes &middot; Stanford University</p>
+      <h1>Jackson Moyer</h1>
+      <p class="lead">Undergraduate researcher in Earth &amp; Planetary Sciences and Physics. I use experiments, numerical models, and remote sensing to understand how liquids and energetic events shape planetary surfaces, and I am applying to planetary science PhD programs.</p>
+      <div class="links">
+        <a class="btn primary" href="#research">See my research</a>
+        <a class="btn" href="mailto:Jacksonmoyer11@gmail.com">Email</a>
+        <a class="btn" href="https://www.linkedin.com/in/jackson-moyer" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://orcid.org/0009-0007-0897-9603" rel="noopener">ORCID</a>
+      </div>
+    </div>
+    <div class="portrait" aria-label="Portrait of Jackson Moyer">
+      <img src="assets/portrait.jpg" alt="Jackson Moyer" onerror="this.remove()">
+      <span aria-hidden="true">JM</span>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section id="about">
+  <div class="wrap">
+    <h2>Research interests</h2>
+    <div class="statement">
+      <p>My central interest is in water, other liquids, and energetic events on other planetary bodies. I am interested in how liquid water moved across Mars&rsquo;s surface, what it eroded and deposited, what that record tells us about early Mars, and how these findings differ from Earth and can inform our thinking about other bodies. I am especially interested in how erosion and sediment transport worked under conditions very different from Earth&rsquo;s. I am also drawn to the energetic events that reshape planetary surfaces, such as impacts, tsunamis, landslides, and floods. Beyond Mars, I find Titan and its putative methane rivers, channels, and transient liquid bodies interesting, as well as the Moon and its impact-dominated surface.</p>
+      <p>I want to approach these questions and problems with experiments first. Laboratory work has shown me how much a well-designed experiment can reveal about the physics behind a system. In graduate school, I want to use experiments to constrain processes like sediment entrainment, erosion, and other similar systems under non-Earth conditions, then build numerical models from those results and test them against data and remote sensing observations of real planetary surfaces.</p>
+      <p>I plan to pursue a PhD in a program focused on planetary science, then continue in research through a postdoctoral position, a national laboratory, or a NASA center. Along the way, I want to build as many applicable skill sets as possible. For example, I want to explore planetary-focused fieldwork in terrestrial analog environments, instrumentation, experimental design, and science communication. I have presented at conferences, and I want to keep doing so, while also speaking with younger students who are curious about space and Earth science.</p>
+      <p>In the long term, I hope to apply to NASA&rsquo;s astronaut program as a mission specialist (geology). I plan to take part in analog missions as early and as often as I can. With these experiences, I hope to build the field, operational, and teamwork experience that human exploration requires.</p>
+    </div>
+  </div>
+</section>
+
+<section id="research">
+  <div class="wrap">
+    <h2>Research</h2>
+    
+
+    <article class="project">
+      <div class="meta"><strong>Current</strong><span>GFZ Helmholtz Centre for Geosciences, Potsdam</span><span>Sept 2026 &ndash; present</span><span>Advisors: Dr. Jens Turowski, Dr. Christian Erikson</span></div>
+      <h3>Initiation of grain motion in fluvial sediment transport</h3>
+      <p>How far a grain protrudes above its neighbors on a river bed is expected to influence when flow can set it in motion. I am testing this with laboratory sediment-bed experiments in which spheres protrude by different amounts from a sand bed. I scan each bed with a Keyence VR-3000 3D profilometer, measure every sphere's protrusion in Python, and use a numerical model relating surface fraction to protrusion to explore variables that are hard to vary in the lab.</p>
+      <div class="status"><b>Status</b>Experiments and analysis are underway. I am preparing results for the EGU General Assembly 2027.</div>
+      <div class="figures">
+        <figure class="wide"><a href="assets/figures/gfz-photo-dem.png" target="_blank" rel="noopener"><img src="assets/figures/gfz-photo-dem.png" alt="Photograph and 3D height map of a sphere-and-sand bed" loading="lazy"></a><figcaption><b>Measuring the bed.</b> Left: photograph of a bed. Right: height map from the 3D profilometer scan, in millimeters above the lowest point.</figcaption></figure>
+        <figure class="wide"><a href="assets/figures/gfz-protrusion.png" target="_blank" rel="noopener"><img src="assets/figures/gfz-protrusion.png" alt="Fitted sphere and height profile defining protrusion" loading="lazy"></a><figcaption><b>Defining protrusion.</b> Each sphere is fit with a sphere (here R = 5.11 mm, fit error 12 &micro;m). Protrusion is the sphere top minus the mean height of the surrounding sand ring: 4.52 mm in this example.</figcaption></figure>
+        <figure class="wide"><a href="assets/figures/gfz-classification.png" target="_blank" rel="noopener"><img src="assets/figures/gfz-classification.png" alt="Photograph and automatic classification of spheres" loading="lazy"></a><figcaption><b>Finding every sphere.</b> Left: the bed photograph. Right: automatic classification of the spheres (blue), the first step in measuring protrusion across a whole bed.</figcaption></figure>
+      </div>
+      <div class="tags"><span>Sediment transport</span><span>Laboratory experiments</span><span>3D profilometry</span><span>Image analysis</span><span>Python</span><span>EGU 2027 (in preparation)</span></div>
+    </article>
+
+    <article class="project">
+      <div class="meta"><strong>Summer 2026</strong><span>NSF REU, Research Opportunities in Rock Deformation, UT Austin</span><span>Advisor: Prof. Chas Bolton</span><span>With Sophia Patzkowski (University of Maryland)</span></div>
+      <h3>Effects of hydraulic drainage state on rupture dynamics along meter-scale faults</h3>
+      <p>The effective stress principle says faults with the same pore-fluid factor &lambda; (pore pressure divided by normal stress) should behave the same regardless of drainage state. We tested this on a meter-scale PMMA fault held at about 5 MPa normal stress and sheared at about 3 &micro;m/s, comparing semi-drained (constant pump pressure) and undrained (constant fluid mass) conditions across &lambda; from 0.3 to 0.75. The fault carries strain gauges, LVDTs, eddy-current sensors, and on-fault pore-pressure transducers. I built the Python pipeline that picks slip events and measures stress drop, pore pressure, and dilation from 10 kHz records, with Mann-Whitney tests at each &lambda;.</p>
+      <div class="finding"><b>Key findings</b>
+        <ul>
+          <li>At lower &lambda; (below 0.65), undrained events release 2&ndash;3 times more stress and slip faster, while semi-drained events recur 2&ndash;2.5 times more often. Above &lambda; of 0.65 the two states are indistinguishable.</li>
+          <li>Counterintuitively, the undrained fault is frictionally stronger (&mu; &asymp; 0.21 versus 0.13), fails less often, and produces the largest events, which pore pressure alone cannot explain.</li>
+          <li>Between events, pore pressure and fault dilation rise together, which runs against the expectation that pressurization accompanies pore-volume loss.</li>
+        </ul>
+      </div>
+      <div class="figures">
+        <figure class="wide"><a href="assets/figures/rord-setup.png" target="_blank" rel="noopener"><img src="assets/figures/rord-setup.png" alt="Experimental setup: loading frame and instrumented meter-scale PMMA fault" loading="lazy"></a><figcaption><b>Experiment.</b> (A) Loading frame and instrumented meter-scale PMMA fault. (B) Stationary block with injection ports and on-fault pore-pressure monitoring wells. Modified from Bolton et al. (2026) and Graham et al. (in review).</figcaption></figure>
+        <figure class="wide"><a href="assets/figures/rord-event-cycles.png" target="_blank" rel="noopener"><img src="assets/figures/rord-event-cycles.png" alt="Shear stress, pore pressure, and fault dilation cycles across lambda" loading="lazy"></a><figcaption><b>Event cycles across &lambda;.</b> Shear stress, pore pressure, and fault dilation versus displacement, offset by &lambda;. Cycles shrink and recur more often as &lambda; rises.</figcaption></figure>
+        <figure class="wide"><a href="assets/figures/rord-boxplots.png" target="_blank" rel="noopener"><img src="assets/figures/rord-boxplots.png" alt="Box plots of stress drop, pore pressure change, dilation, and friction change by lambda" loading="lazy"></a><figcaption><b>Drainage state matters at low &lambda;.</b> Stress drop (D), interseismic pore-pressure change (E), interseismic dilation (F), and friction change per event (G), by &lambda; and drainage state.</figcaption></figure>
+        <figure class="wide"><a href="assets/figures/rord-scaling.png" target="_blank" rel="noopener"><img src="assets/figures/rord-scaling.png" alt="Stress drop versus peak slip rate, and shear stress versus effective normal stress" loading="lazy"></a><figcaption><b>Scaling.</b> Stress drop versus peak slip rate (H), and shear stress versus effective normal stress with linear fits per drainage state (I).</figcaption></figure>
+      </div>
+      <p class="note">Presented as a poster at the AGU Annual Meeting, 8 December 2026 (MR23A-3765). Supported by the NSF R.O.R.D. REU Site, award EAR-2447634.</p>
+      <div class="tags"><span>Fault mechanics</span><span>Pore pressure</span><span>Stick-slip experiments</span><span>10 kHz data</span><span>Statistics</span><span>Python</span><span>AGU 2026 poster</span></div>
+    </article>
+
+    <article class="project">
+      <div class="meta"><strong>In progress</strong><span>Stanford Earth &amp; Planetary Surface Processes Lab (SESUR)</span><span>Since 2025</span><span>Advisor: Prof. Mathieu Lap&ocirc;tre</span><span>Worked under Claire Blaske, PhD student</span></div>
+      <h3>Impact-generated tsunamis on a Late Hesperian to Early Amazonian Mars</h3>
+      <p>Boulder deposits on Mars have been interpreted as the work of tsunamis from meteor impacts into a northern ocean, a hypothesis that would reshape our picture of Martian climate and water. I modeled the wave dynamics in three steps. First, I traced wave rays over model bathymetry to study refraction. Second, I derived and implemented a simplified initial condition for the water surface and ocean bottom immediately after impact, from impact-cratering scaling relationships and mass conservation. Third, I simulated crater collapse, propagation, and shoreline inundation with ANUGA, a finite-volume shallow-water solver, over Martian topography.</p>
+      <div class="status"><b>Status</b>In progress. The project is temporarily on hold while I am away from campus, and I expect it to grow into my senior thesis, along with related offshoots.</div>
+      <div class="finding"><b>Key finding</b>
+        <ul>
+          <li>Wave refraction is not affected by gravity. The slope of the ocean bottom and the frequency of the wave control the ray paths.</li>
+        </ul>
+      </div>
+      <div class="figures">
+        <figure class="wide"><a href="assets/figures/mars-refraction.png" target="_blank" rel="noopener"><img src="assets/figures/mars-refraction.png" alt="Ray paths over model bathymetry with Earth gravity and Mars gravity" loading="lazy"></a><figcaption><b>Refraction.</b> Ray paths at T = 300 s and &theta; = 45&deg; over the same model topography with Earth gravity (left) and Mars gravity (right) are essentially identical.</figcaption></figure>
+        <figure class=""><a href="assets/figures/mars-initial-conditions.png" target="_blank" rel="noopener"><img src="assets/figures/mars-initial-conditions.png" alt="Schematic and elevation profile of initial conditions in a shallow ocean" loading="lazy"></a><figcaption><b>Initial conditions.</b> A schematic and elevation profile of the post-impact water surface in a shallow ocean, which sets the starting point for each simulation.</figcaption></figure>
+        <figure class=""><a href="assets/figures/mars-inundation.png" target="_blank" rel="noopener"><img src="assets/figures/mars-inundation.png" alt="Simulated wave elevation over Martian topography" loading="lazy"></a><figcaption><b>Toward the shoreline.</b> Simulated wave elevation over Martian topography as the wave reaches the shorelines of Chryse Planitia, Arabia Terra, and Tempe Terra.</figcaption></figure>
+      </div>
+      <p class="note">Presented as a highlighted oral and poster at the Stanford Doerr School of Sustainability Fall Research Symposium, October 2025. Next, I plan to vary source location, impactor size, ocean height, and bed friction, then test whether these waves could have carried the boulder distributions seen today.</p>
+      <div class="tags"><span>Mars paleohydrology</span><span>Impact tsunamis</span><span>Shallow water equations</span><span>ANUGA</span><span>JMARS</span><span>QGIS</span><span>HPC</span></div>
+    </article>
+  </div>
+</section>
+
+<section id="presentations">
+  <div class="wrap">
+    <h2>Presentations</h2>
+    <p class="kicker">&nbsp;</p>
+    <div class="rows">
+      <div class="row"><div class="when">December 2026</div><div><h3>AGU Annual Meeting, San Francisco</h3><p>Poster MR23A-3765, Physical Properties of Earth Materials session, 8 December: &ldquo;Effects of Hydraulic Drainage State on Laboratory Rupture Dynamics Along Meter-Scale Faults&rdquo; (Moyer, Patzkowski, Bolton)</p></div></div>
+      <div class="row"><div class="when">October 2025</div><div><h3>Stanford Doerr School of Sustainability Fall Research Symposium</h3><p>Highlighted oral and poster presenter: &ldquo;Modeling Impact-Generated Tsunamis over a Late Hesperian to Early Amazonian Ocean On Mars&rdquo; (Moyer, Blaske, Lap&ocirc;tre)</p></div></div>
+      <div class="row"><div class="when">2027</div><div><h3>EGU General Assembly (in preparation)</h3><p>Results on the initiation of grain motion in fluvial sediment transport.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Education and experience</h2>
+    <p class="kicker">&nbsp;</p>
+    <div class="rows">
+      <div class="row"><div class="when">2024 &ndash; present</div><div><h3>Stanford University</h3><p>B.S. in Earth and Planetary Sciences and B.S. in Physics (geophysics focus). Coursework includes Foundations of Contemporary Geophysics, Geophysical Mechanics and Dynamics, Machine Learning and the Physical Sciences, Planetary Science, and Paleomagnetism.</p></div></div>
+      <div class="row"><div class="when">2023 &ndash; 2024</div><div><h3>NASA citizen science (Zooniverse)</h3><p>Hundreds of volunteer hours classifying Martian surface and atmospheric features, detecting asteroids including previously unreported objects, and classifying deep-space imagery.</p></div></div>
+      <div class="row"><div class="when">2022 &ndash; 2023</div><div><h3>TLG Aerospace, engineering intern</h3><p>Built an engineering database of design parameters and performance data and computational models used to verify designs, and took part in wind tunnel testing.</p></div></div>
+      <div class="row"><div class="when">2024 &ndash; present</div><div><h3>Leadership and outreach</h3><p>Student Advisor for Stanford's COLLEGE program, Team and Social Relations Manager for the Stanford men's club ultimate team, and Member Engagement Chair for Phi Kappa Psi. Earlier, president of my high school environmental club and a volunteer STEM tutor for students in grades two through eight.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    
+    <div class="skills">
+      <div><h3>Programming</h3><p>Python (intermediate: NumPy, SciPy, pandas, Matplotlib, Jupyter), MATLAB (intermediate), R (intermediate), LaTeX (basic)</p></div>
+      <div><h3>Planetary &amp; geospatial</h3><p>QGIS, JMARS, and ANUGA (intermediate); DEMs, raster data, and high-sampling-rate data</p></div>
+      <div><h3>Instrumentation</h3><p>LVDTs, pressure transducers, strain gauges, acoustic and eddy current sensors (intermediate); Keyence 3D profilometry (basic)</p></div>
+      <div><h3>Field &amp; systems</h3><p>Geologic compass, strike and dip, topographic navigation (intermediate); macOS and Windows (proficient), Linux and Sherlock cluster (basic)</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <h2>Get in touch</h2>
+      <p>I am happy to talk with prospective advisors and graduate programs about planetary surface processes, experimental work, and fit.</p>
+      <p><a href="mailto:Jacksonmoyer11@gmail.com">Jacksonmoyer11@gmail.com</a> &middot; <a href="https://www.linkedin.com/in/jackson-moyer" rel="noopener">LinkedIn</a> &middot; <a href="https://orcid.org/0009-0007-0897-9603" rel="noopener">ORCID 0009-0007-0897-9603</a></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">&copy; 2026 Jackson Moyer &middot; Banner: color-shaded topographic map of Mars (MOLA, NASA).</div>
+</footer>
+
+</body>
+</html>
